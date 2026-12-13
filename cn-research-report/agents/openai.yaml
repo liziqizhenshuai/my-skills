@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文科研技术报告"
+  short_description: "撰写和润色独立中文科技报告，核对实验数据、科研插图、三线表与版式"
+  default_prompt: "请使用 $cn-research-report 按任务书和现有材料整理独立技术报告，保留可核验的数据和结论，检查图表及分页。"
